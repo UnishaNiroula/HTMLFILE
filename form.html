@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<head>
+    <title>HTML Layout</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            background-color: #191a0a;
+            color: rgb(142, 138, 138);
+            height: 10vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+        }
+        nav ul {
+            list-style: none;       
+            display: flex;          
+            margin: 0;              
+            padding: 0;          
+        }
+        nav ul li{
+            font-size: 20px;
+            margin-left: 30px;
+            padding: 20px;
+        }
+        nav ul li:hover{
+            cursor: pointer;
+            background-color: aliceblue;
+            color: rgb(195, 152, 152);
+        }
+        main {
+            display: flex;
+            gap: 10px;
+        }
+        div{
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+        #left_panel{
+            background-color: #433633;
+            margin-left: 0.5%;
+            height: 80vh;
+            width: 32%;
+            border: 2px solid rgb(27, 27, 24);    
+        }
+        #mid_panel{
+            background-color: #84686a;
+            height: 80vh;
+            width: 32%;
+            border: 2px solid black;
+        }
+        p{
+            font-size: 25px;
+            color: white;
+        }
+        .Socials a{
+            margin: 10px;
+            padding: 10px;
+            font-size: 25px;
+            color: white;
+            display: block;
+            text-decoration: none;
+        }
+        .Socials a:hover{
+            cursor: pointer;
+            color: black;
+        }
+        #right_panel{
+            background-color: #e28113;
+            height: 80vh;
+            width: 32%;
+            border: 2px solid black;
+        }
+        img{
+            margin-top: 17vh;
+            height: 80%;
+            width: 100%;
+
+        }
+        footer{
+            background-color: #e9171e;
+            height: 8vh;
+            width: 100%;
+            color: lightcyan;
+            text-align: center;
+            font-size: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    
+        <header>
+            <nav>
+            <ul>
+            <li>Home</li>
+            <li>About Me</li>
+            <li>Contact</li>
+            </ul>
+            </nav>
+        </header>
+        <main>
+            <div id="left_panel">
+                <h2>Introduction</h2>
+                <p>Hi, I am Unisha Niroula, a passionate and curious learner currently pursuing my B.Sc.CSIT at Padmakanya Multiple Campus.<br>
+         I am passionate about the learning neew skill and have deep interest in learning,problem and challenge fascinate me alot. <br>
+                Iam excited about opportunities that challenge me, help me expand my skills, and allow me to contribute to impactful projects. </p>
+            </div>
+            <div id="mid_panel">
+                <h2>Social Media</h2>
+                <div class="Socials">
+                <a href="" target="_blank" class="fa fa-facebook"> Facebook</a>
+                <a href="" target="_blank" class="fa fa-instagram"> Instagram</a>
+                <a href="" target="_blank" class="fa fa-linkedin"> Linked In</a>
+                <a href="https://www.youtue.com/@yunishaniroula3" target="_blank" class="fa fa-youtube"> </a>
+                </div>
+            </div>
+            <div id="right_panel">
+                <img src="profile_picture.png" alt="profile image">
+
+            </div>
+        </main>
+        <footer> Copyright &copy; Unisha Niroula</footer>
+    
+</body>
+</html>
